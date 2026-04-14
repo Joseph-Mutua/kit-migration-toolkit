@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+reports/*.json
+reports/*.csv
+reports/*.ndjson
+state/*.json
+!reports/.gitkeep
+!state/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
+

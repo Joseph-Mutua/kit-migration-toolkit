@@ -1,0 +1,40 @@
+{
+  "name": "kit-migration-toolkit",
+  "version": "1.0.0",
+  "description": "A consent-safe CSV migration CLI for Kit API v4.",
+  "type": "module",
+  "bin": {
+    "kit-migrate": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "migrate": "tsx src/cli/index.ts migrate",
+    "validate": "tsx src/cli/index.ts validate",
+    "transform": "tsx src/cli/index.ts transform",
+    "preview": "tsx src/cli/index.ts preview",
+    "reconcile": "tsx src/cli/index.ts reconcile",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "csv-parse": "^7.0.2",
+    "dotenv": "^17.4.2",
+    "p-limit": "^7.3.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@vitest/coverage-v8": "^4.1.10",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  }
+}
