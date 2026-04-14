@@ -48,6 +48,10 @@ export function createProgram(): Command {
     .option("--execute", "perform authorized Kit API writes")
     .option("--migration-id <id>", "stable migration/checkpoint identifier", "creatorops-demo")
     .option("--report-dir <directory>", "report output directory", "reports")
+    .option("--state-file <file>", "checkpoint file (defaults to state/<migration-id>.json)")
+    .option("--batch-size <count>", "records per checkpointed batch", "50")
+    .option("--concurrency <count>", "maximum concurrent subscriber records", "2")
+    .option("--resume", "resume from a matching checkpoint")
     .action(migrateCommand);
 
   return program;

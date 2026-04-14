@@ -26,6 +26,17 @@ export interface PrepareMigrationOptions {
   now?: () => Date;
 }
 
+export function assertSafeExecuteData(result: TransformResult): void {
+  const reserved = result.ready.filter((subscriber) =>
+    /\.(?:test|invalid)$/.test(subscriber.email.split("@")[1] ?? ""),
+  );
+  if (reserved.length > 0) {
+    throw new Error(
+      `Execute blocked: ${reserved.length} migration-ready addresses use reserved test domains`,
+    );
+  }
+}
+
 export async function prepareDryRun(options: PrepareMigrationOptions): Promise<PreparedMigration> {
   const now = options.now ?? (() => new Date());
   const started = now();
@@ -48,4 +59,3 @@ export async function prepareDryRun(options: PrepareMigrationOptions): Promise<P
     },
   };
 }
-
