@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { Command } from "commander";
 import { config as loadEnvironment } from "dotenv";
+import { migrateCommand } from "./commands/migrate.js";
 import { previewCommand } from "./commands/preview.js";
 import { transformCommand } from "./commands/transform.js";
 import { validateCommand } from "./commands/validate.js";
@@ -37,6 +38,17 @@ export function createProgram(): Command {
     .requiredOption("-c, --config <file>", "mapping configuration JSON")
     .option("-l, --limit <count>", "sample records to display", "5")
     .action(previewCommand);
+
+  program
+    .command("migrate")
+    .description("Analyze or execute a migration; execution must be explicit")
+    .argument("<file>", "source CSV file")
+    .requiredOption("-c, --config <file>", "mapping configuration JSON")
+    .option("--dry-run", "analyze and report without calling Kit")
+    .option("--execute", "perform authorized Kit API writes")
+    .option("--migration-id <id>", "stable migration/checkpoint identifier", "creatorops-demo")
+    .option("--report-dir <directory>", "report output directory", "reports")
+    .action(migrateCommand);
 
   return program;
 }
