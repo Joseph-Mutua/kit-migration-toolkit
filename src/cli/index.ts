@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { Command } from "commander";
 import { config as loadEnvironment } from "dotenv";
+import { previewCommand } from "./commands/preview.js";
 import { transformCommand } from "./commands/transform.js";
 import { validateCommand } from "./commands/validate.js";
 
@@ -28,6 +29,14 @@ export function createProgram(): Command {
     .requiredOption("-c, --config <file>", "mapping configuration JSON")
     .option("-o, --out <directory>", "output directory", "reports/transform")
     .action(transformCommand);
+
+  program
+    .command("preview")
+    .description("Display a masked, read-only migration preview")
+    .argument("<file>", "source CSV file")
+    .requiredOption("-c, --config <file>", "mapping configuration JSON")
+    .option("-l, --limit <count>", "sample records to display", "5")
+    .action(previewCommand);
 
   return program;
 }
