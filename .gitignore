@@ -7,10 +7,12 @@ coverage/
 reports/*.json
 reports/*.csv
 reports/*.ndjson
+reports/**/*.json
+reports/**/*.csv
+reports/**/*.ndjson
 state/*.json
 !reports/.gitkeep
 !state/.gitkeep
 *.log
 .DS_Store
 Thumbs.db
-
