@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { Command } from "commander";
 import { config as loadEnvironment } from "dotenv";
+import { transformCommand } from "./commands/transform.js";
 import { validateCommand } from "./commands/validate.js";
 
 loadEnvironment({ quiet: true });
@@ -20,6 +21,14 @@ export function createProgram(): Command {
     .requiredOption("-c, --config <file>", "mapping configuration JSON")
     .action(validateCommand);
 
+  program
+    .command("transform")
+    .description("Write Kit-ready, suppression, and rejection CSV files")
+    .argument("<file>", "source CSV file")
+    .requiredOption("-c, --config <file>", "mapping configuration JSON")
+    .option("-o, --out <directory>", "output directory", "reports/transform")
+    .action(transformCommand);
+
   return program;
 }
 
@@ -34,4 +43,3 @@ export async function main(argv = process.argv): Promise<void> {
 }
 
 await main();
-
