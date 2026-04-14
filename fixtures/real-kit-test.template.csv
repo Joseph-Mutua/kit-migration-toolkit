@@ -1,0 +1,7 @@
+EMAIL,FNAME,STATUS,TAGS,LAST_CHANGED,CONSENT_AT,CONSENT_SOURCE,COMPANY,ROLE,SOURCE,ORIG_PLATFORM,SIGNUP_DATE
+REPLACE_WITH_OWNED_ALIAS_1,Test One,subscribed,"AI Guide,Interest: AI",2026-08-14T08:00:00Z,2026-08-14T08:00:00Z,Controlled migration test,CreatorOps Academy,Designer,AI Guide,Mailchimp,2026-08-14
+REPLACE_WITH_OWNED_ALIAS_2,Test Two,subscribed,"Newsletter,Engagement: High",2026-08-14T08:00:00Z,2026-08-14T08:00:00Z,Controlled migration test,CreatorOps Academy,Consultant,Newsletter,Mailchimp,2026-08-14
+REPLACE_WITH_OWNED_ALIAS_3,Test Three,subscribed,"Customer: Course,Interest: Automation",2026-08-14T08:00:00Z,2026-08-14T08:00:00Z,Controlled migration test,CreatorOps Academy,Designer,Organic,Mailchimp,2026-08-14
+REPLACE_WITH_OWNED_ALIAS_4,Test Four,subscribed,"Automation Webinar,Interest: Freelancing",2026-08-14T08:00:00Z,2026-08-14T08:00:00Z,Controlled migration test,CreatorOps Academy,Writer,Automation Webinar,Mailchimp,2026-08-14
+REPLACE_WITH_OWNED_ALIAS_5,Test Five,subscribed,"Customer: Consulting,VIP",2026-08-14T08:00:00Z,2026-08-14T08:00:00Z,Controlled migration test,CreatorOps Academy,Consultant,Organic,Mailchimp,2026-08-14
+

@@ -1,0 +1,27 @@
+EMAIL,FNAME,STATUS,TAGS,LAST_CHANGED,CONSENT_AT,CONSENT_SOURCE,COMPANY,ROLE,SOURCE,ORIG_PLATFORM,SIGNUP_DATE
+anna@example.test,Anna,subscribed,"Newsletter,AI Guide,Interest: AI",2026-08-01T10:00:00Z,2025-01-10T09:00:00Z,AI Guide,Acme Studio,Designer,AI Guide,Mailchimp,2025-01-10
+sam@example.test,Sam,subscribed,"Newsletter,Interest: Freelancing",2026-07-30T08:00:00Z,2024-11-12T08:00:00Z,Newsletter,,Designer,Newsletter,Mailchimp,2024-11-12
+maya@example.test,Maya,active,"Automation Webinar,Interest: Automation",2026-08-02T09:00:00Z,2026-02-01T09:00:00Z,Webinar,Bright Pixel,Consultant,Automation Webinar,Mailchimp,2026-02-01
+noah@example.test,Noah,subscribed,"Newsletter,Engagement: High",2026-08-03T09:00:00Z,2025-03-01T09:00:00Z,Newsletter,Northstar Creative,Writer,Newsletter,Mailchimp,2025-03-01
+priya@example.test,Priya,subscribed,"AI Guide,Interest: AI,Engagement: High",2026-08-04T09:00:00Z,2026-01-04T09:00:00Z,AI Guide,,Designer,AI Guide,Mailchimp,2026-01-04
+omar@example.test,Omar,subscribed,"Newsletter,Engagement: Medium",2026-07-01T09:00:00Z,2024-09-10T09:00:00Z,Newsletter,Canvas & Code,Developer,Newsletter,Mailchimp,2024-09-10
+ruth@example.test,Ruth,subscribed,"Customer: Course,Newsletter",2026-08-05T09:00:00Z,2023-10-11T09:00:00Z,Course checkout,Ruth Studio,Designer,Organic,Mailchimp,2023-10-11
+lina@example.test,Lina,subscribed,"Customer: Consulting,VIP",2026-08-06T09:00:00Z,2025-05-11T09:00:00Z,Consulting inquiry,Lina Works,Consultant,Organic,Mailchimp,2025-05-11
+kamau@example.test,Kamau,subscribed,"Automation Webinar,Engagement: Medium",2026-06-10T09:00:00Z,2025-07-12T09:00:00Z,Webinar,,Developer,Automation Webinar,Mailchimp,2025-07-12
+grace@example.test,Grace,subscribed,"Newsletter,Interest: Freelancing",2026-08-07T09:00:00Z,2026-03-03T09:00:00Z,Newsletter,Grace Design,Studio Owner,Newsletter,Mailchimp,2026-03-03
+chen@example.test,Chen,subscribed,"AI Guide,Interest: Automation",2026-08-08T09:00:00Z,2025-08-08T09:00:00Z,AI Guide,,Designer,AI Guide,Mailchimp,2025-08-08
+fatima@example.test,Fatima,subscribed,"Newsletter,Engagement: Low",2025-06-08T09:00:00Z,2024-06-08T09:00:00Z,Newsletter,Farah Studio,Writer,Newsletter,Mailchimp,2024-06-08
+david@example.test,David,subscribed,"Interest: AI,Interest: Automation",2026-08-09T09:00:00Z,2025-12-09T09:00:00Z,Organic,,Developer,Organic,Mailchimp,2025-12-09
+elena@example.test,Elena,subscribed,"Newsletter,Engagement: High",2026-08-10T09:00:00Z,2025-10-09T09:00:00Z,Newsletter,Elena Studio,Designer,Newsletter,Mailchimp,2025-10-09
+hassan@example.test,Hassan,subscribed,"Automation Webinar,Interest: Freelancing",2026-08-11T09:00:00Z,2026-04-10T09:00:00Z,Webinar,,Consultant,Automation Webinar,Mailchimp,2026-04-10
+ivy@example.test,Ivy,unsubscribed,Newsletter,2026-07-01T09:00:00Z,2024-01-01T09:00:00Z,Newsletter,,Designer,Newsletter,Mailchimp,2024-01-01
+james@example.test,James,cancelled,AI Guide,2026-07-02T09:00:00Z,2025-01-01T09:00:00Z,AI Guide,,Writer,AI Guide,Mailchimp,2025-01-01
+bounced@example.test,Bounce,cleaned,Newsletter,2026-07-03T09:00:00Z,,,Old Co,Designer,Newsletter,Mailchimp,2023-01-01
+complaint@example.test,Complaint,complained,Newsletter,2026-07-04T09:00:00Z,,,Old Co,Designer,Newsletter,Mailchimp,2023-01-02
+bad@,Bad,subscribed,Newsletter,2026-08-01T09:00:00Z,2026-01-01T09:00:00Z,Newsletter,,Designer,Newsletter,Mailchimp,2026-01-01
+" ANNA@EXAMPLE.TEST "," Anna ",active,"NEWSLETTER, AI GUIDE",2026-08-12T09:00:00Z,2025-01-10T09:00:00Z,AI Guide,Acme Studio,Designer,AI Guide,Mailchimp,2025-01-10
+SAM@EXAMPLE.TEST,Samuel,unsubscribed,Newsletter,2026-08-12T10:00:00Z,2024-11-12T08:00:00Z,Newsletter,Sam Studio,Designer,Newsletter,Mailchimp,2024-11-12
+missing-consent@example.test,Missing,subscribed,Newsletter,2026-08-12T11:00:00Z,,Newsletter,,Designer,Newsletter,Mailchimp,2026-01-01
+second-bounce@example.test,Second,bounced,Newsletter,2026-07-05T09:00:00Z,,,Old Co,Designer,Newsletter,Mailchimp,2023-01-03
+quinn@example.test,Quinn,subscribed,"AI Guide,Interest: AI",2026-08-13T09:00:00Z,2026-05-13T09:00:00Z,AI Guide,Quinn Creative,Designer,AI Guide,Mailchimp,2026-05-13
+
