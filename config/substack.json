@@ -1,0 +1,21 @@
+{
+  "sourceName": "Substack",
+  "columns": {
+    "email": "email",
+    "firstName": "name",
+    "status": "subscription_status",
+    "updatedAt": "subscription_updated_at",
+    "fields": {
+      "original_signup_date": "subscription_created_at",
+      "acquisition_source": "subscription_source"
+    }
+  },
+  "statusAliases": {
+    "subscribed": "subscribed",
+    "unsubscribed": "unsubscribed",
+    "bounced": "cleaned",
+    "spam_complaint": "complained"
+  },
+  "migrationTag": "migration-substack-toolkit"
+}
+

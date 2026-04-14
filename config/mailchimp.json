@@ -1,0 +1,36 @@
+{
+  "sourceName": "Mailchimp",
+  "columns": {
+    "email": "EMAIL",
+    "firstName": "FNAME",
+    "status": "STATUS",
+    "tags": "TAGS",
+    "updatedAt": "LAST_CHANGED",
+    "consentAt": "CONSENT_AT",
+    "consentSource": "CONSENT_SOURCE",
+    "fields": {
+      "company": "COMPANY",
+      "role": "ROLE",
+      "acquisition_source": "SOURCE",
+      "original_platform": "ORIG_PLATFORM",
+      "original_signup_date": "SIGNUP_DATE"
+    }
+  },
+  "tagMap": {
+    "Newsletter": "newsletter-weekly",
+    "AI Guide": "source-ai-guide",
+    "Automation Webinar": "source-webinar",
+    "Interest: AI": "interest-ai",
+    "Interest: Automation": "interest-automation",
+    "Interest: Freelancing": "interest-freelancing",
+    "Customer: Course": "customer-course",
+    "Customer: Consulting": "customer-consulting",
+    "Engagement: High": "engagement-high",
+    "Engagement: Medium": "engagement-medium",
+    "Engagement: Low": "engagement-low",
+    "VIP": "service-vip"
+  },
+  "includeUnmappedTags": false,
+  "migrationTag": "migration-mailchimp-toolkit"
+}
+

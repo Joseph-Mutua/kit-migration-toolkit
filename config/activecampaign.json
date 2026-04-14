@@ -1,0 +1,23 @@
+{
+  "sourceName": "ActiveCampaign",
+  "columns": {
+    "email": "Email",
+    "firstName": "First Name",
+    "status": "Status",
+    "tags": "Tags",
+    "updatedAt": "Date Updated",
+    "fields": {
+      "company": "Organization",
+      "role": "Job Title",
+      "original_signup_date": "Date Created"
+    }
+  },
+  "statusAliases": {
+    "subscribed": "subscribed",
+    "unsubscribed": "unsubscribed",
+    "bounced": "cleaned",
+    "complained": "complained"
+  },
+  "migrationTag": "migration-activecampaign-toolkit"
+}
+

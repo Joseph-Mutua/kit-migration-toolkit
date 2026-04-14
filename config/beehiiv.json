@@ -1,0 +1,23 @@
+{
+  "sourceName": "Beehiiv",
+  "columns": {
+    "email": "email",
+    "firstName": "first_name",
+    "status": "status",
+    "tags": "tags",
+    "updatedAt": "updated_at",
+    "fields": {
+      "acquisition_source": "utm_source",
+      "original_signup_date": "created_at"
+    }
+  },
+  "statusAliases": {
+    "active": "subscribed",
+    "inactive": "unsubscribed",
+    "validating": "unsubscribed",
+    "complained": "complained",
+    "bounced": "cleaned"
+  },
+  "migrationTag": "migration-beehiiv-toolkit"
+}
+
