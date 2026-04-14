@@ -1,0 +1,18 @@
+{
+  "sourceName": "Generic CSV",
+  "columns": {
+    "email": "email",
+    "firstName": "first_name",
+    "status": "status",
+    "tags": "tags",
+    "updatedAt": "updated_at",
+    "consentAt": "consent_at",
+    "consentSource": "consent_source",
+    "fields": {
+      "company": "company",
+      "role": "role"
+    }
+  },
+  "migrationTag": "migration-generic"
+}
+
