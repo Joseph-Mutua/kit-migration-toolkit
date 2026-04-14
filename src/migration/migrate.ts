@@ -43,6 +43,10 @@ export async function prepareDryRun(options: PrepareMigrationOptions): Promise<P
   const config = await loadConfig(options.configFile);
   const source = await parseCsvFile(options.file, { delimiter: config.delimiter });
   const result = transformRecords(source, config);
+  const expectedTagCounts = result.ready.reduce<Record<string, number>>((counts, subscriber) => {
+    for (const tag of subscriber.tags) counts[tag] = (counts[tag] ?? 0) + 1;
+    return counts;
+  }, {});
   const completed = now();
   return {
     result,
@@ -54,6 +58,10 @@ export async function prepareDryRun(options: PrepareMigrationOptions): Promise<P
       durationMs: Math.max(0, completed.valueOf() - started.valueOf()),
       sourceFile: resolve(options.file),
       configFile: resolve(options.configFile),
+      migrationTag: config.migrationTag ?? null,
+      expectedTagCounts: Object.fromEntries(
+        Object.entries(expectedTagCounts).sort(([left], [right]) => left.localeCompare(right)),
+      ),
       analysis: result.analysis,
       execution: emptyExecution(),
     },

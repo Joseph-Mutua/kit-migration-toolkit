@@ -101,7 +101,18 @@ export interface MigrationReport {
   durationMs: number;
   sourceFile: string;
   configFile: string;
+  migrationTag: string | null;
+  expectedTagCounts: Record<string, number>;
   analysis: MigrationAnalysis;
   execution: ExecutionStats;
 }
 
+export interface ReconciliationResult {
+  migrationId: string;
+  checkedAt: string;
+  expectedSubscribers: number;
+  actualSubscribers: number;
+  subscriberVariance: number;
+  tagCounts: Array<{ tag: string; expected: number; actual: number; variance: number }>;
+  result: "PASS" | "FAIL";
+}

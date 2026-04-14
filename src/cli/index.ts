@@ -3,6 +3,7 @@ import { Command } from "commander";
 import { config as loadEnvironment } from "dotenv";
 import { migrateCommand } from "./commands/migrate.js";
 import { previewCommand } from "./commands/preview.js";
+import { reconcileCommand } from "./commands/reconcile.js";
 import { transformCommand } from "./commands/transform.js";
 import { validateCommand } from "./commands/validate.js";
 
@@ -53,6 +54,14 @@ export function createProgram(): Command {
     .option("--concurrency <count>", "maximum concurrent subscriber records", "2")
     .option("--resume", "resume from a matching checkpoint")
     .action(migrateCommand);
+
+  program
+    .command("reconcile")
+    .description("Compare an executed migration report with the tagged Kit cohort")
+    .argument("<migration-id>", "migration/report identifier")
+    .option("--report-dir <directory>", "report directory", "reports")
+    .option("--report <file>", "explicit migration JSON report")
+    .action(reconcileCommand);
 
   return program;
 }
